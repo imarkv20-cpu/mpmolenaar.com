@@ -343,3 +343,23 @@ h1 {
   height: auto;
   box-shadow: 0 12px 32px rgba(0, 0, 0, .18);
 }
+.purchase-links strong {
+  font-weight: 600;
+}
+
+.purchase-links a {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-color: rgba(128, 128, 128, 0.7);
+  text-underline-offset: 0.2em;
+  transition: text-decoration-color 0.2s ease;
+}
+
+.purchase-links a:hover {
+  text-decoration-color: currentColor;
+}
+
+.link-separator {
+  margin: 0 0.35rem;
+  color: #888;
+}
